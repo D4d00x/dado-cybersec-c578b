@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-11-28T14:41:13.701Z",
+  "lastUpdated": "2026-11-29T14:41:35.678Z",
   "articles": [
     {
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "excerpt": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
+      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+      "excerpt": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable...",
       "date": "2026-11-27",
       "category": "Hotbild",
       "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/"
+      "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/"
     },
     {
       "title": "NCSC – CERT-SE veckobrev v.48",
