@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-11-29T14:41:35.678Z",
+  "lastUpdated": "2026-11-30T17:40:09.929Z",
   "articles": [
     {
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "excerpt": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable...",
-      "date": "2026-11-27",
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "excerpt": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted...",
+      "date": "2026-11-30",
       "category": "Hotbild",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/"
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
     },
     {
-      "title": "NCSC – CERT-SE veckobrev v.48",
-      "excerpt": "I veckans brev riktar vi särskild uppmärksamhet mot utvecklingen av AI-assisterade cyberangrepp och hur organisationer kan stärka sitt skydd mot dessa. Hotaktörers användning av AI möjliggör snabbare...",
-      "date": "2026-11-27",
+      "title": "Kritisk sårbarhet i Apache Axis",
+      "excerpt": "Apache har publicerat säkerhetsuppdateringar gällande en kritisk sårbarhet i det öppna källkodsramverket Apache Axis. [1]",
+      "date": "2026-11-19",
       "category": "Varning",
       "source": "CERT-SE",
-      "link": "https://www.cert.se/2026/11/ncsc-cert-se-veckobrev-v48.html"
+      "link": "https://www.cert.se/2026/11/kritisk-sarbarhet-i-apache.html"
     },
     {
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "excerpt": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in...",
-      "date": "2026-11-27",
-      "category": "Praktiska tips",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html"
+      "title": "AI agents can cut security corners—and you wouldn’t even notice",
+      "excerpt": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains...",
+      "date": "2026-11-30",
+      "category": "Nyheter",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/"
     },
     {
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "excerpt": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
+      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+      "excerpt": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+      "date": "2026-11-30",
+      "category": "Nyheter",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/"
+    },
+    {
+      "title": "Com group leader gets 14.5 years for blackmailing young girls",
+      "excerpt": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of...",
+      "date": "2026-11-30",
+      "category": "Nyheter",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/"
+    },
+    {
+      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+      "excerpt": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea...",
       "date": "2026-11-27",
       "category": "Hotbild",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/"
-    },
-    {
-      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-      "excerpt": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN,...",
-      "date": "2026-11-27",
-      "category": "Praktiska tips",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/"
-    },
-    {
-      "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-      "excerpt": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges...",
-      "date": "2026-11-26",
-      "category": "Hotbild",
       "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html"
+      "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html"
     }
   ]
 }
