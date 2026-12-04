@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T05:49:01.426Z",
+  "lastUpdated": "2026-12-04T06:30:32.153Z",
   "articles": [
     {
       "title": "Kritisk sårbarhet i Apache Axis",
@@ -10,44 +10,44 @@
       "link": "https://www.cert.se/2026/11/kritisk-sarbarhet-i-apache.html"
     },
     {
-      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-      "excerpt": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker...",
-      "date": "2026-12-02",
+      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+      "excerpt": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and...",
+      "date": "2026-12-03",
       "category": "Hotbild",
       "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+      "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html"
     },
     {
-      "title": "WhatsApp blocks logins on iPhones running older iOS versions",
-      "excerpt": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
-      "date": "2026-12-02",
+      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+      "excerpt": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
+      "date": "2026-12-03",
       "category": "Praktiska tips",
       "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/"
+      "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/"
     },
     {
-      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-      "excerpt": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of...",
-      "date": "2026-12-01",
+      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+      "excerpt": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
+      "date": "2026-12-03",
       "category": "Hotbild",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
     },
     {
-      "title": "AI-assisterade cyberangrepp och vikten av grundläggande cybersäkerhetsarbete",
-      "excerpt": "NCSC publicerade i fredags en artikel om AI-assisterade cyberangrepp och vikten av grundläggande cybersäkerhetsarbete. Från flera länder finns rapporter om att AI-verktyget Artex använts vid angrepp...",
-      "date": "2026-11-30",
-      "category": "Varning",
-      "source": "CERT-SE",
-      "link": "https://www.cert.se/2026/11/AI-assisterade-cyberangrepp-och-vikten-av-grundlaggande-cybersakerhetsarbete.html"
+      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "excerpt": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails...",
+      "date": "2026-12-03",
+      "category": "Praktiska tips",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
     },
     {
-      "title": "Patchtisdag november 2026",
-      "excerpt": "Flera leverantörer har släppt sina månatliga säkerhetsuppdateringar för november.",
-      "date": "2026-11-11",
-      "category": "Varning",
-      "source": "CERT-SE",
-      "link": "https://www.cert.se/2026/11/patchtisdag-november-2026.html"
+      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+      "excerpt": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
+      "date": "2026-12-03",
+      "category": "Nyheter",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/"
     }
   ]
 }
