@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T14:50:50.524Z",
+  "lastUpdated": "2026-12-06T14:49:15.447Z",
   "articles": [
     {
       "title": "NCSC – CERT-SE veckobrev v.49",
@@ -26,12 +26,12 @@
       "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
     },
     {
-      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-      "excerpt": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam...",
-      "date": "2026-12-04",
-      "category": "Praktiska tips",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "excerpt": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during...",
+      "date": "2026-12-05",
+      "category": "Nyheter",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
     },
     {
       "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
