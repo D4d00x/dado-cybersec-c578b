@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-12-07T17:46:28.379Z",
+  "lastUpdated": "2026-12-08T17:22:13.311Z",
   "articles": [
     {
-      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-      "excerpt": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email...",
-      "date": "2026-12-07",
-      "category": "Hotbild",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
-    },
-    {
-      "title": "NCSC – CERT-SE veckobrev v.49",
-      "excerpt": "Den 3 december publicerade NCSC information om behovet av att öka takten i övergången till kvantsäker kryptografi. – Sverige är väl förberett för övergången till kvantsäker kryptografi och det finns...",
-      "date": "2026-12-04",
+      "title": "Kritisk sårbarhet i Microsoft Exchange",
+      "excerpt": "Microsoft har publicerat information om en kritisk sårbarhet i Microsoft Exchange. Sårbarheten har fått beteckningen CVE-2026-145693 och har en CVSS-klassning på 9.3. [1] CISA har lagt till...",
+      "date": "2026-12-08",
       "category": "Varning",
       "source": "CERT-SE",
-      "link": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v49.html"
+      "link": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-ms-exchange.html"
     },
     {
-      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-      "excerpt": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators,...",
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "excerpt": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The...",
       "date": "2026-12-07",
-      "category": "Praktiska tips",
+      "category": "Hotbild",
       "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html"
+      "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
     },
     {
-      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-      "excerpt": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the...",
-      "date": "2026-12-07",
-      "category": "Hotbild",
+      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+      "excerpt": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect...",
+      "date": "2026-12-08",
+      "category": "Praktiska tips",
       "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/"
+      "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/"
     },
     {
-      "title": "NRG Energy discloses data breach exposing customer information",
-      "excerpt": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
-      "date": "2026-12-07",
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "excerpt": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+      "date": "2026-12-08",
       "category": "Hotbild",
       "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
+      "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
     },
     {
-      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-      "excerpt": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been...",
-      "date": "2026-12-07",
-      "category": "Hotbild",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
+      "title": "NCSC – CERT-SE veckobrev v.48",
+      "excerpt": "I veckans brev riktar vi särskild uppmärksamhet mot utvecklingen av AI-assisterade cyberangrepp och hur organisationer kan stärka sitt skydd mot dessa. Hotaktörers användning av AI möjliggör snabbare...",
+      "date": "2026-11-27",
+      "category": "Varning",
+      "source": "CERT-SE",
+      "link": "https://www.cert.se/2026/11/ncsc-cert-se-veckobrev-v48.html"
+    },
+    {
+      "title": "Facit för CERT-SE CTF 2026",
+      "excerpt": "Vi på CERT-SE vill tacka alla som deltog i årets CERT-SE CTF-utmaning. Rättning av inskickade svar sker successivt, och utskick av ett exklusivt klistermärke till de som har alla rätt kommer att...",
+      "date": "2026-11-24",
+      "category": "Varning",
+      "source": "CERT-SE",
+      "link": "https://www.cert.se/2026/11/facit-for-cert-se-ctf-2026.html"
     }
   ]
 }
