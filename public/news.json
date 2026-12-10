@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-12-09T19:34:37.301Z",
+  "lastUpdated": "2026-12-10T21:33:26.782Z",
   "articles": [
     {
-      "title": "BM26-004 Sårbarheter i Microsoft-produkter",
-      "excerpt": "I samband med december månads patchtisdag har Microsoft publicerat information om två sårbarheter som CERT-SE bedömer behöver åtgärdas omedelbart.",
-      "date": "2026-12-09",
-      "category": "Varning",
-      "source": "CERT-SE",
-      "link": "https://www.cert.se/2026/12/sarbarheter-i-microsoft.html"
-    },
-    {
-      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-      "excerpt": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to...",
-      "date": "2026-12-09",
+      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "excerpt": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+      "date": "2026-12-10",
       "category": "Hotbild",
       "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
     },
     {
-      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-      "excerpt": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity,...",
-      "date": "2026-12-09",
-      "category": "Nyheter",
+      "title": "Kritisk sårbarhet i F5 BIG-IP APM",
+      "excerpt": "F5 har publicerat information om en kritisk sårbarhet i F5 BIG-IP Access Policy Manager (APM). [1] Sårbarheten har fått beteckningen CVE-2026-145717 och har fått en CVSS-klassning på 9.8.",
+      "date": "2026-12-10",
+      "category": "Varning",
+      "source": "CERT-SE",
+      "link": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-f5.html"
+    },
+    {
+      "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+      "excerpt": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the...",
+      "date": "2026-12-10",
+      "category": "Praktiska tips",
       "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
+      "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html"
     },
     {
-      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-      "excerpt": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the...",
-      "date": "2026-12-09",
+      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+      "excerpt": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The...",
+      "date": "2026-12-10",
       "category": "Hotbild",
       "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
+      "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"
     },
     {
-      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-      "excerpt": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly...",
-      "date": "2026-12-09",
+      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "excerpt": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said...",
+      "date": "2026-12-10",
       "category": "Hotbild",
       "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html"
+      "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
     },
     {
-      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-      "excerpt": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and...",
-      "date": "2026-12-09",
+      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+      "excerpt": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised...",
+      "date": "2026-12-10",
       "category": "Hotbild",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/"
     }
   ]
 }
