@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-12-10T21:33:26.782Z",
+  "lastUpdated": "2026-12-11T22:35:24.277Z",
   "articles": [
     {
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "excerpt": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-      "date": "2026-12-10",
-      "category": "Hotbild",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+      "title": "NCSC – CERT-SE veckobrev v.50",
+      "excerpt": "Den 9 december publicerade NCSC – CERT-SE ett blixtmeddelande med anledning av tekniska sårbarheter i Microsoft-produkter. Sårbarheterna benämns NemesIIS och IIS2Bleed. I veckans brev kan du läsa mer...",
+      "date": "2026-12-11",
+      "category": "Varning",
+      "source": "CERT-SE",
+      "link": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v50.html"
     },
     {
-      "title": "Kritisk sårbarhet i F5 BIG-IP APM",
-      "excerpt": "F5 har publicerat information om en kritisk sårbarhet i F5 BIG-IP Access Policy Manager (APM). [1] Sårbarheten har fått beteckningen CVE-2026-145717 och har fått en CVSS-klassning på 9.8.",
+      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+      "excerpt": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability,...",
+      "date": "2026-12-11",
+      "category": "Hotbild",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+    },
+    {
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "excerpt": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive...",
+      "date": "2026-12-11",
+      "category": "Praktiska tips",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
+    },
+    {
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "excerpt": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+      "date": "2026-12-11",
+      "category": "Hotbild",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
+    },
+    {
+      "title": "Sårbarhet i Cisco AsyncOS",
+      "excerpt": "Cisco har publicerat information om en sårbarhet i antispammotorn i Cisco AsyncOS för Cisco Secure Email Gateway. [1] Sårbarheten har fått beteckningen CVE-2026-131530 och har fått en CVSS-klassning...",
       "date": "2026-12-10",
       "category": "Varning",
       "source": "CERT-SE",
-      "link": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-f5.html"
+      "link": "https://www.cert.se/2026/12/sarbarhet-i-cisco-asyncos.html"
     },
     {
-      "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
-      "excerpt": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the...",
-      "date": "2026-12-10",
-      "category": "Praktiska tips",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html"
-    },
-    {
-      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-      "excerpt": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The...",
-      "date": "2026-12-10",
-      "category": "Hotbild",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"
-    },
-    {
-      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-      "excerpt": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said...",
-      "date": "2026-12-10",
-      "category": "Hotbild",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
-    },
-    {
-      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
-      "excerpt": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised...",
-      "date": "2026-12-10",
-      "category": "Hotbild",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/"
+      "title": "MISP-SE öppnar dörrarna för privat sektor",
+      "excerpt": "Svensk cybersäkerhet blir starkare när fler aktörer samarbetar. Nu tar MISP-SE nästa steg och välkomnar organisationer från den privata sektorn att bli en del av Sveriges nationella plattform för...",
+      "date": "2026-12-09",
+      "category": "Varning",
+      "source": "CERT-SE",
+      "link": "https://www.cert.se/2026/12/misp-oppnar-for-privat-sektor.html"
     }
   ]
 }
