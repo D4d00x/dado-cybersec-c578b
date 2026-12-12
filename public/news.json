@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T22:35:24.277Z",
+  "lastUpdated": "2026-12-12T21:11:23.952Z",
   "articles": [
     {
       "title": "NCSC – CERT-SE veckobrev v.50",
@@ -10,14 +10,6 @@
       "link": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v50.html"
     },
     {
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "excerpt": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability,...",
-      "date": "2026-12-11",
-      "category": "Hotbild",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
-    },
-    {
       "title": "Unpatched critical orjson Python library flaws allow code execution",
       "excerpt": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive...",
       "date": "2026-12-11",
@@ -26,28 +18,36 @@
       "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
     },
     {
-      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "excerpt": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "excerpt": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc...",
       "date": "2026-12-11",
       "category": "Hotbild",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
     },
     {
-      "title": "Sårbarhet i Cisco AsyncOS",
-      "excerpt": "Cisco har publicerat information om en sårbarhet i antispammotorn i Cisco AsyncOS för Cisco Secure Email Gateway. [1] Sårbarheten har fått beteckningen CVE-2026-131530 och har fått en CVSS-klassning...",
-      "date": "2026-12-10",
-      "category": "Varning",
-      "source": "CERT-SE",
-      "link": "https://www.cert.se/2026/12/sarbarhet-i-cisco-asyncos.html"
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "excerpt": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity...",
+      "date": "2026-12-11",
+      "category": "Hotbild",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
     },
     {
-      "title": "MISP-SE öppnar dörrarna för privat sektor",
-      "excerpt": "Svensk cybersäkerhet blir starkare när fler aktörer samarbetar. Nu tar MISP-SE nästa steg och välkomnar organisationer från den privata sektorn att bli en del av Sveriges nationella plattform för...",
-      "date": "2026-12-09",
-      "category": "Varning",
-      "source": "CERT-SE",
-      "link": "https://www.cert.se/2026/12/misp-oppnar-for-privat-sektor.html"
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+      "excerpt": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more...",
+      "date": "2026-12-11",
+      "category": "Hotbild",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+    },
+    {
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "excerpt": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was...",
+      "date": "2026-12-11",
+      "category": "Praktiska tips",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
     }
   ]
 }
