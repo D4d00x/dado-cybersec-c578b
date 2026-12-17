@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-12-16T16:26:21.471Z",
+  "lastUpdated": "2026-12-17T12:00:38.350Z",
   "articles": [
     {
-      "title": "Vägledning för att hantera aktuella sårbarheter i Microsoft-produkter",
-      "excerpt": "Microsoft kommunicerade i början av december säkerhetsuppdateringar för tre nya sårbarheter som utnyttjas aktivt: CVE-2026-142748, CVE-2026-145705 och CVE-2026-105519.",
-      "date": "2026-12-16",
-      "category": "Varning",
-      "source": "CERT-SE",
-      "link": "https://www.cert.se/2026/12/vagledning-for-att-hantera-aktuella-sarbarheter-i-Microsoft-produkter.html"
-    },
-    {
-      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-      "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities...",
-      "date": "2026-12-16",
+      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "excerpt": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web...",
+      "date": "2026-12-17",
       "category": "Hotbild",
       "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+      "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
     },
     {
-      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-      "excerpt": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions,...",
-      "date": "2026-12-16",
-      "category": "Praktiska tips",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/"
-    },
-    {
-      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-      "excerpt": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\"...",
-      "date": "2026-12-16",
-      "category": "Hotbild",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
-    },
-    {
-      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-      "excerpt": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
-      "date": "2026-12-16",
-      "category": "Hotbild",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
-    },
-    {
-      "title": "Patchtisdag december 2026",
-      "excerpt": "Flera leverantörer har släppt sina månatliga säkerhetsuppdateringar för december.",
-      "date": "2026-12-09",
+      "title": "BM26-005 Sårbarhet i Ciscos VPN-webbserver",
+      "excerpt": "Cisco har publicerat information om en sårbarhet i Cisco Secure Firewall Adaptive Security Appliance (ASA) och Secure Firewall Threat Defense (FTD) Software VPN Web Server. [1] Sårbarheten har fått...",
+      "date": "2026-12-17",
       "category": "Varning",
       "source": "CERT-SE",
-      "link": "https://www.cert.se/2026/12/patchtisdag-december-2026.html"
+      "link": "https://www.cert.se/2026/12/sarbarhet-i-ciscos-vpn-webbserver.html"
+    },
+    {
+      "title": "Resy dining reservation service taken offline after security incident",
+      "excerpt": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+      "date": "2026-12-16",
+      "category": "Nyheter",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/"
+    },
+    {
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "excerpt": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS...",
+      "date": "2026-12-17",
+      "category": "Hotbild",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+    },
+    {
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "excerpt": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+      "date": "2026-12-16",
+      "category": "Hotbild",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
+    },
+    {
+      "title": "NCSC – CERT-SE veckobrev v.50",
+      "excerpt": "Den 9 december publicerade NCSC – CERT-SE ett blixtmeddelande med anledning av tekniska sårbarheter i Microsoft-produkter. Sårbarheterna benämns NemesIIS och IIS2Bleed. I veckans brev kan du läsa mer...",
+      "date": "2026-12-11",
+      "category": "Varning",
+      "source": "CERT-SE",
+      "link": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v50.html"
     }
   ]
 }
