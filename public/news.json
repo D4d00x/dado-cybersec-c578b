@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-12-17T12:00:38.350Z",
+  "lastUpdated": "2026-12-18T11:43:21.986Z",
   "articles": [
     {
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "excerpt": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web...",
-      "date": "2026-12-17",
-      "category": "Hotbild",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
-    },
-    {
-      "title": "BM26-005 Sårbarhet i Ciscos VPN-webbserver",
-      "excerpt": "Cisco har publicerat information om en sårbarhet i Cisco Secure Firewall Adaptive Security Appliance (ASA) och Secure Firewall Threat Defense (FTD) Software VPN Web Server. [1] Sårbarheten har fått...",
-      "date": "2026-12-17",
+      "title": "NCSC – CERT-SE veckobrev v.51",
+      "excerpt": "I veckan publicerades ett blixtmeddelande med anledning av en sårbarhet i VPN-webbservern i Cisco Secure Firewall Adaptive Security Appliance (ASA) Software och Cisco Secure Firewall Threat Defense...",
+      "date": "2026-12-18",
       "category": "Varning",
       "source": "CERT-SE",
-      "link": "https://www.cert.se/2026/12/sarbarhet-i-ciscos-vpn-webbserver.html"
+      "link": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v51.html"
     },
     {
-      "title": "Resy dining reservation service taken offline after security incident",
-      "excerpt": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-      "date": "2026-12-16",
-      "category": "Nyheter",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/"
-    },
-    {
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "excerpt": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS...",
-      "date": "2026-12-17",
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "excerpt": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+      "date": "2026-12-18",
       "category": "Hotbild",
       "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+      "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
     },
     {
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "excerpt": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-      "date": "2026-12-16",
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "excerpt": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are...",
+      "date": "2026-12-18",
+      "category": "Praktiska tips",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+    },
+    {
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "excerpt": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+      "date": "2026-12-18",
       "category": "Hotbild",
       "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
+      "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
     },
     {
-      "title": "NCSC – CERT-SE veckobrev v.50",
-      "excerpt": "Den 9 december publicerade NCSC – CERT-SE ett blixtmeddelande med anledning av tekniska sårbarheter i Microsoft-produkter. Sårbarheterna benämns NemesIIS och IIS2Bleed. I veckans brev kan du läsa mer...",
+      "title": "Allvarlig sårbarhet i Microsoft IIS",
+      "excerpt": "Microsoft har publicerat säkerhetsuppdateringar gällande en allvarlig sårbarhet i Internet Information Services (IIS). [1]",
       "date": "2026-12-11",
       "category": "Varning",
       "source": "CERT-SE",
-      "link": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v50.html"
+      "link": "https://www.cert.se/2026/12/allvarlig-sarbarhet-i-microsoft-iis.html"
+    },
+    {
+      "title": "Allvarlig sårbarhet i PAN-OS och Panorama",
+      "excerpt": "Palo Alto Networks har publicerat information om en allvarlig sårbarhet som påverkar operativsystemet PAN-OS och plattformen Panorama. [1]",
+      "date": "2026-12-11",
+      "category": "Varning",
+      "source": "CERT-SE",
+      "link": "https://www.cert.se/2026/12/allvarlig-sarbarhet-i-pan-os-och-panorama.html"
     }
   ]
 }
