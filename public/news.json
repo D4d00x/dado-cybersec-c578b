@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T11:43:21.986Z",
+  "lastUpdated": "2026-12-19T11:11:08.004Z",
   "articles": [
     {
       "title": "NCSC – CERT-SE veckobrev v.51",
@@ -18,36 +18,36 @@
       "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
     },
     {
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-      "excerpt": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are...",
-      "date": "2026-12-18",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "excerpt": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result...",
+      "date": "2026-12-19",
       "category": "Praktiska tips",
       "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+      "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
     },
     {
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "excerpt": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager...",
+      "date": "2026-12-19",
+      "category": "Hotbild",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+    },
+    {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "excerpt": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called...",
       "date": "2026-12-18",
       "category": "Hotbild",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
     },
     {
-      "title": "Allvarlig sårbarhet i Microsoft IIS",
-      "excerpt": "Microsoft har publicerat säkerhetsuppdateringar gällande en allvarlig sårbarhet i Internet Information Services (IIS). [1]",
-      "date": "2026-12-11",
-      "category": "Varning",
-      "source": "CERT-SE",
-      "link": "https://www.cert.se/2026/12/allvarlig-sarbarhet-i-microsoft-iis.html"
-    },
-    {
-      "title": "Allvarlig sårbarhet i PAN-OS och Panorama",
-      "excerpt": "Palo Alto Networks har publicerat information om en allvarlig sårbarhet som påverkar operativsystemet PAN-OS och plattformen Panorama. [1]",
-      "date": "2026-12-11",
-      "category": "Varning",
-      "source": "CERT-SE",
-      "link": "https://www.cert.se/2026/12/allvarlig-sarbarhet-i-pan-os-och-panorama.html"
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "excerpt": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the...",
+      "date": "2026-12-18",
+      "category": "Nyheter",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
     }
   ]
 }
