@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T11:11:08.004Z",
+  "lastUpdated": "2026-12-20T11:19:23.156Z",
   "articles": [
     {
       "title": "NCSC – CERT-SE veckobrev v.51",
@@ -34,20 +34,20 @@
       "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
     },
     {
-      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "excerpt": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called...",
-      "date": "2026-12-18",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "excerpt": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's...",
+      "date": "2026-12-19",
       "category": "Hotbild",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
     },
     {
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "excerpt": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the...",
-      "date": "2026-12-18",
-      "category": "Nyheter",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "excerpt": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
+      "date": "2026-12-19",
+      "category": "Hotbild",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
     }
   ]
 }
