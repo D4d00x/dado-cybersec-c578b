@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-20T11:19:23.156Z",
+  "lastUpdated": "2026-12-21T13:43:50.571Z",
   "articles": [
+    {
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "excerpt": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without...",
+      "date": "2026-12-21",
+      "category": "Hotbild",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+    },
     {
       "title": "NCSC – CERT-SE veckobrev v.51",
       "excerpt": "I veckan publicerades ett blixtmeddelande med anledning av en sårbarhet i VPN-webbservern i Cisco Secure Firewall Adaptive Security Appliance (ASA) Software och Cisco Secure Firewall Threat Defense...",
@@ -8,14 +16,6 @@
       "category": "Varning",
       "source": "CERT-SE",
       "link": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v51.html"
-    },
-    {
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "excerpt": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-      "date": "2026-12-18",
-      "category": "Hotbild",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
     },
     {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
