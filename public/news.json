@@ -1,21 +1,45 @@
 {
-  "lastUpdated": "2026-12-22T13:06:48.830Z",
+  "lastUpdated": "2026-12-23T12:49:58.102Z",
   "articles": [
     {
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-      "excerpt": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS...",
-      "date": "2026-12-22",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "excerpt": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+      "date": "2026-12-23",
       "category": "Hotbild",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
     },
     {
-      "title": "Säkerställ beredskap för cyberhot inför jul- och nyårshelgerna",
-      "excerpt": "Hösten har präglats av ett stort antal cyberhot och användandet av avancerade AI-modeller för att hitta och utnyttja sårbarheter. Det har medfört en hög belastning på många verksamheter. Samtidigt...",
-      "date": "2026-12-22",
+      "title": "NCSC – CERT-SE veckobrev v.51",
+      "excerpt": "I veckan publicerades ett blixtmeddelande med anledning av en sårbarhet i VPN-webbservern i Cisco Secure Firewall Adaptive Security Appliance (ASA) Software och Cisco Secure Firewall Threat Defense...",
+      "date": "2026-12-18",
       "category": "Varning",
       "source": "CERT-SE",
-      "link": "https://www.cert.se/2026/12/sakerstall-beredskap-for-cyberhot-infor-jul-och-nyarshelgerna.html"
+      "link": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v51.html"
+    },
+    {
+      "title": "Why Helpdesk Verification Has to Work Both Ways",
+      "excerpt": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session...",
+      "date": "2026-12-23",
+      "category": "Nyheter",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html"
+    },
+    {
+      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "excerpt": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the...",
+      "date": "2026-12-23",
+      "category": "Praktiska tips",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+    },
+    {
+      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "excerpt": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized...",
+      "date": "2026-12-23",
+      "category": "Nyheter",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/"
     },
     {
       "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
@@ -24,30 +48,6 @@
       "category": "Nyheter",
       "source": "The Hacker News",
       "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
-    },
-    {
-      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-      "excerpt": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally...",
-      "date": "2026-12-22",
-      "category": "Nyheter",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
-    },
-    {
-      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-      "excerpt": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants...",
-      "date": "2026-12-22",
-      "category": "Nyheter",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
-    },
-    {
-      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-      "excerpt": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have...",
-      "date": "2026-12-22",
-      "category": "Nyheter",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
     }
   ]
 }
