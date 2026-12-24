@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T12:49:58.102Z",
+  "lastUpdated": "2026-12-24T12:54:39.630Z",
   "articles": [
     {
       "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
@@ -18,36 +18,36 @@
       "link": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v51.html"
     },
     {
-      "title": "Why Helpdesk Verification Has to Work Both Ways",
-      "excerpt": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session...",
-      "date": "2026-12-23",
-      "category": "Nyheter",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html"
-    },
-    {
-      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-      "excerpt": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the...",
-      "date": "2026-12-23",
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "excerpt": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are...",
+      "date": "2026-12-24",
       "category": "Praktiska tips",
       "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
     },
     {
-      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-      "excerpt": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized...",
-      "date": "2026-12-23",
-      "category": "Nyheter",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "excerpt": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+      "date": "2026-12-24",
+      "category": "Hotbild",
       "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/"
+      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
     },
     {
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "excerpt": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model....",
+      "title": "Säkerställ beredskap för cyberhot inför jul- och nyårshelgerna",
+      "excerpt": "Hösten har präglats av ett stort antal cyberhot och användandet av avancerade AI-modeller för att hitta och utnyttja sårbarheter. Det har medfört en hög belastning på många verksamheter. Samtidigt...",
       "date": "2026-12-22",
-      "category": "Nyheter",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+      "category": "Varning",
+      "source": "CERT-SE",
+      "link": "https://www.cert.se/2026/12/sakerstall-beredskap-for-cyberhot-infor-jul-och-nyarshelgerna.html"
+    },
+    {
+      "title": "NCSC – CERT-SE veckobrev v.50",
+      "excerpt": "Den 9 december publicerade NCSC – CERT-SE ett blixtmeddelande med anledning av tekniska sårbarheter i Microsoft-produkter. Sårbarheterna benämns NemesIIS och IIS2Bleed. I veckans brev kan du läsa mer...",
+      "date": "2026-12-11",
+      "category": "Varning",
+      "source": "CERT-SE",
+      "link": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v50.html"
     }
   ]
 }
