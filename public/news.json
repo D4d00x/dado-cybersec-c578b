@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T12:46:29.026Z",
+  "lastUpdated": "2026-12-26T12:02:51.420Z",
   "articles": [
     {
       "title": "NCSC – CERT-SE veckobrev v.51",
@@ -10,14 +10,6 @@
       "link": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v51.html"
     },
     {
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "excerpt": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are...",
-      "date": "2026-12-24",
-      "category": "Praktiska tips",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
-    },
-    {
       "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
       "excerpt": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
       "date": "2026-12-24",
@@ -26,28 +18,36 @@
       "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
     },
     {
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "excerpt": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-      "date": "2026-12-24",
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "excerpt": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in...",
+      "date": "2026-12-25",
+      "category": "Nyheter",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+    },
+    {
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "excerpt": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The...",
+      "date": "2026-12-25",
+      "category": "Nyheter",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+    },
+    {
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "excerpt": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host...",
+      "date": "2026-12-25",
+      "category": "Nyheter",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+    },
+    {
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "excerpt": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root....",
+      "date": "2026-12-25",
       "category": "Hotbild",
       "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
-    },
-    {
-      "title": "Säkerställ beredskap för cyberhot inför jul- och nyårshelgerna",
-      "excerpt": "Hösten har präglats av ett stort antal cyberhot och användandet av avancerade AI-modeller för att hitta och utnyttja sårbarheter. Det har medfört en hög belastning på många verksamheter. Samtidigt...",
-      "date": "2026-12-22",
-      "category": "Varning",
-      "source": "CERT-SE",
-      "link": "https://www.cert.se/2026/12/sakerstall-beredskap-for-cyberhot-infor-jul-och-nyarshelgerna.html"
-    },
-    {
-      "title": "BM26-005 Sårbarhet i Ciscos VPN-webbserver",
-      "excerpt": "Cisco har publicerat information om en sårbarhet i Cisco Secure Firewall Adaptive Security Appliance (ASA) och Secure Firewall Threat Defense (FTD) Software VPN Web Server. [1] Sårbarheten har fått...",
-      "date": "2026-12-17",
-      "category": "Varning",
-      "source": "CERT-SE",
-      "link": "https://www.cert.se/2026/12/sarbarhet-i-ciscos-vpn-webbserver.html"
+      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
     }
   ]
 }
