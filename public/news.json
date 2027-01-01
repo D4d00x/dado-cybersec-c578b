@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-31T13:37:27.786Z",
+  "lastUpdated": "2027-01-01T14:05:44.717Z",
   "articles": [
+    {
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "excerpt": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical...",
+      "date": "2027-01-01",
+      "category": "Hotbild",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
+    },
     {
       "title": "NCSC – CERT-SE veckobrev v.51",
       "excerpt": "I veckan publicerades ett blixtmeddelande med anledning av en sårbarhet i VPN-webbservern i Cisco Secure Firewall Adaptive Security Appliance (ASA) Software och Cisco Secure Firewall Threat Defense...",
@@ -10,44 +18,36 @@
       "link": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v51.html"
     },
     {
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "excerpt": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which...",
-      "date": "2026-12-30",
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "excerpt": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module...",
+      "date": "2027-01-01",
+      "category": "Nyheter",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+    },
+    {
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "excerpt": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became...",
+      "date": "2026-12-31",
       "category": "Hotbild",
       "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+      "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
     },
     {
-      "title": "Webinar: Why protecting passwords is no longer enough",
-      "excerpt": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind...",
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "excerpt": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic,...",
       "date": "2026-12-30",
-      "category": "Praktiska tips",
+      "category": "Nyheter",
       "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/"
+      "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
     },
     {
-      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-      "excerpt": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
-      "date": "2026-12-30",
-      "category": "Hotbild",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
-    },
-    {
-      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-      "excerpt": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
-      "date": "2026-12-30",
-      "category": "Hotbild",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
-    },
-    {
-      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-      "excerpt": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the...",
-      "date": "2026-12-30",
-      "category": "Hotbild",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+      "title": "NCSC – CERT-SE veckobrev v.50",
+      "excerpt": "Den 9 december publicerade NCSC – CERT-SE ett blixtmeddelande med anledning av tekniska sårbarheter i Microsoft-produkter. Sårbarheterna benämns NemesIIS och IIS2Bleed. I veckans brev kan du läsa mer...",
+      "date": "2026-12-11",
+      "category": "Varning",
+      "source": "CERT-SE",
+      "link": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v50.html"
     }
   ]
 }
