@@ -1,14 +1,6 @@
 {
-  "lastUpdated": "2027-01-01T14:05:44.717Z",
+  "lastUpdated": "2027-01-02T12:44:59.271Z",
   "articles": [
-    {
-      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
-      "excerpt": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical...",
-      "date": "2027-01-01",
-      "category": "Hotbild",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
-    },
     {
       "title": "NCSC – CERT-SE veckobrev v.51",
       "excerpt": "I veckan publicerades ett blixtmeddelande med anledning av en sårbarhet i VPN-webbservern i Cisco Secure Firewall Adaptive Security Appliance (ASA) Software och Cisco Secure Firewall Threat Defense...",
@@ -16,6 +8,14 @@
       "category": "Varning",
       "source": "CERT-SE",
       "link": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v51.html"
+    },
+    {
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "excerpt": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical...",
+      "date": "2027-01-01",
+      "category": "Hotbild",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
     },
     {
       "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
